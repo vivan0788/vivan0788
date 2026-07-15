@@ -1,7 +1,7 @@
 <img src="banner.png" width="100%">
 # Hi there 👋 I'm Avinash Sahani
 
-🎓 Class 12 Passout | Future BTech CSE Student from India 🇮🇳  
+🎓 BTech CS Student from India 🇮🇳  
 💻 Passionate about Programming & Technology  
 🎮 Building Mobile Games  
 📱 Learning Android Development  
