@@ -1,4 +1,4 @@
-<img src="banner.png" width="100%">
+<img src="bannerr.png" width="100%">
 <div align="center">
 
 <h1>👋 Hi, I'm Avinash Sahani</h1>
